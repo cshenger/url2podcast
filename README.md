@@ -1,6 +1,8 @@
 # URL 转播客 Agent
 
-![URL 转播客 Agent Logo](images/logo.png)
+<p align="center">
+  <img src="images/logo.png" alt="URL 转播客 Agent Logo" width="160" />
+</p>
 
 输入一个网页地址或本地文稿，自动生成一段「主持人 + 嘉宾」的双人对话播客：抓取并清洗正文 → LLM 生成对话脚本 → 分角色 TTS 合成 → FFmpeg 拼接为单条 MP3 → 生成封面 → 在拟物收音机界面里播放、看逐句文稿。
 
